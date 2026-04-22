@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "nameWithOwner": "koala73/worldmonitor",
+    "stargazerCount": 51431,
+    "updatedAt": "2026-04-22T20:26:36Z",
+    "url": "https://github.com/koala73/worldmonitor"
+  },
+  "issues": [
+    {
+      "number": 3296,
+      "title": "Improve data freshness tracking and update strategy",
+      "url": "https://github.com/koala73/worldmonitor/issues/3296"
+    },
+    {
+      "number": 3288,
+      "title": "shipping/v2: implement webhook delivery worker with DNS-rebinding guard",
+      "url": "https://github.com/koala73/worldmonitor/issues/3288"
+    },
+    {
+      "number": 3283,
+      "title": "feat(analyst): multi-language digest search for chat analyst context",
+      "url": "https://github.com/koala73/worldmonitor/issues/3283"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 3294,
+      "title": "feat(energy): pipeline registries (gas + oil) \u2014 Week 2 Day 6",
+      "url": "https://github.com/koala73/worldmonitor/pull/3294"
+    },
+    {
+      "number": 3292,
+      "title": "fix(leads): replace string Convex mutation names with typed api.* handles",
+      "url": "https://github.com/koala73/worldmonitor/pull/3292"
+    },
+    {
+      "number": 3287,
+      "title": "chore(api): sebuf migration follow-ups (post-#3242)",
+      "url": "https://github.com/koala73/worldmonitor/pull/3287"
+    }
+  ]
+}

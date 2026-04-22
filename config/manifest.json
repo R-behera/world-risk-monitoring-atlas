@@ -1,0 +1,70 @@
+{
+  "slug": "world-risk-monitoring-atlas",
+  "title": "World Risk Monitoring Atlas",
+  "industry": "global risk analytics",
+  "problem": "Strategy and operations teams need a living atlas of geopolitical, climate, and market risk signals in one view.",
+  "audience": "global risk analytics",
+  "upstream": "koala73/worldmonitor",
+  "upstream_url": "https://github.com/koala73/worldmonitor",
+  "upstream_description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+  "upstream_stars": 51431,
+  "upstream_updated_at": "2026-04-22T20:26:36Z",
+  "theme": {
+    "bg": "#08100e",
+    "surface": "#101d1a",
+    "ink": "#ebfff8",
+    "muted": "#8eb5a6",
+    "accent": "#4ce0b3",
+    "accent2": "#8fb8ff"
+  },
+  "scene": "signal-wave",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "51431",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Strategy and operations teams need a living atlas of geopolitical, climate, and market risk signals in one view."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface"
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/world-risk-monitoring-atlas/"
+}
